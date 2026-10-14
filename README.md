@@ -60,7 +60,7 @@ portfolio/
 ├── assets/
 │   ├── profile.jpg         # Your profile photo (you add this)
 │   ├── favicon.png         # Browser tab icon (you add this)
-│   └── Mark_Jeryl_Omandam_CV.pdf  # Your resume PDF (you add this)
+│   └── Mark_Jeryl_Omandam_Resume.pdf  # Your resume PDF
 ├── README.md
 └── .gitignore
 ```
@@ -96,7 +96,7 @@ The website will work immediately, but you should add these files to the `assets
 |------|-------------|
 | `assets/profile.jpg` | Your portrait photo (square or 4:5 ratio works best). |
 | `assets/favicon.png` | A small square icon for the browser tab (16×16 or 32×32 px). |
-| `assets/Mark_Jeryl_Omandam_CV.pdf` | Your resume/CV in PDF format. |
+| `assets/Mark_Jeryl_Omandam_Resume.pdf` | Your resume PDF. |
 
 ## Placeholders You Should Replace
 
